@@ -11,10 +11,7 @@ To determine whether or not ruby is installed on your machine, open your termina
 ruby --version
 ```
 
-If ruby is installed, you can move on to [Launching your server](#jekyll)
-```bash
-
-```
+If ruby is installed, you can move on to [Launching your server](#jekyll). Otherwise, follow the tutorial [here](https://www.ruby-lang.org/en/documentation/installation/) to get ruby up and running in your environment.
 
 #### <a href="#jekyll" name='jekyll'></a>Launching Your Server
 1. clone the github repo onto your site. If you are not sure how to do this, follow the [tutorial at githubpages](https://pages.github.com)
