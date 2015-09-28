@@ -28,6 +28,9 @@ gem install bundler
 ```
 
 4. Once the bundler is installed, you can simply run `bundle install` to install all dependancies needed for our project.
+```bash
+bundle install
+```
 
 5. Lastly, to launch your server, run 
 ```bash
